@@ -362,6 +362,9 @@ if {$part_variant=="Z20"} {
     connect_bd_net [get_bd_pins marga/run_o] [get_bd_ports run_o]
     
 } elseif {$part_variant=="Z10"} {
+    create_bd_port -dir O -type data q_gate_o
+    connect_bd_net [get_bd_ports q_gate_o] [get_bd_pins marga/q_gate_o]
+
     # Not enough pins on Z10 for trigger input (TODO: add trig_i elsewhere so
     # that both Z10 and Z20 can be externally triggered)
     # connect_bd_net [get_bd_pins const_0/dout] [get_bd_pins marga/trig_i]
