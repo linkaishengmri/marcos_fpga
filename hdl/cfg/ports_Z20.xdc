@@ -198,6 +198,13 @@ set_property PACKAGE_PIN M14 [get_ports {exp_n_tri_io[7]}]
 set_property IOSTANDARD LVCMOS33 [get_ports rx_gate_o]
 set_property PACKAGE_PIN H18 [get_ports rx_gate_o]
 
+# Independent active-high Q-switch gate (MaRGA buffer 15, bit 5).
+set_property PACKAGE_PIN K18 [get_ports q_gate_o]
+set_property IOSTANDARD LVCMOS33 [get_ports q_gate_o]
+set_property SLEW SLOW [get_ports q_gate_o]
+set_property DRIVE 4 [get_ports q_gate_o]
+set_property PULLTYPE PULLDOWN [get_ports q_gate_o]
+
 # Trigger input, DIO8_N (RP-122 only)
 set_property IOSTANDARD LVCMOS33 [get_ports trig_i]
 set_property PACKAGE_PIN G18 [get_ports trig_i]

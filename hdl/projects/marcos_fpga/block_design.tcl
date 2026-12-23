@@ -336,6 +336,9 @@ if {$part_variant=="Z20"} {
     create_bd_port -dir O -type data rx_gate_o
     connect_bd_net [get_bd_ports rx_gate_o] [get_bd_pins marga/rx_gate_o]
 
+    create_bd_port -dir O -type data q_gate_o
+    connect_bd_net [get_bd_ports q_gate_o] [get_bd_pins marga/q_gate_o]
+
     create_bd_port -dir I -type data trig_i
     connect_bd_net [get_bd_ports trig_i] [get_bd_pins marga/trig_i]
 
